@@ -5,7 +5,7 @@
 <br>
 
 [![Website](https://img.shields.io/badge/tesros.com-2F45D8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tesros.com)
-[![Book a call](https://img.shields.io/badge/Book_a_call-111113?style=for-the-badge&logo=googlemeet&logoColor=00AC47)](https://tesros.com/contact)
+[![Book a call](https://img.shields.io/badge/Book_a_call-111113?style=for-the-badge&logo=googlemeet&logoColor=00AC47)](https://cal.com/tesros/intro-call)
 [![Email](https://img.shields.io/badge/hello@tesros.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@tesros.com)
 
 <br>
@@ -116,7 +116,7 @@ We don't only build for others. These two are ours. Our own team designs, builds
 Tell us what you want to build, even if it's still rough. An expert reads and replies to every message.
 
 [![Tell us your idea](https://img.shields.io/badge/Tell_us_your_idea_→-2F45D8?style=for-the-badge)](https://tesros.com/contact)
-[![Book a call](https://img.shields.io/badge/Book_a_call-111113?style=for-the-badge&logo=googlemeet&logoColor=00AC47)](https://tesros.com/contact)
+[![Book a call](https://img.shields.io/badge/Book_a_call-111113?style=for-the-badge&logo=googlemeet&logoColor=00AC47)](https://cal.com/tesros/intro-call)
 
 <sub>© 2026 Tesros · Dhaka, Bangladesh · <a href="https://tesros.com">tesros.com</a></sub>
 
