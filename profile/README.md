@@ -10,17 +10,10 @@
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/tesros)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tesros)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tesros)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tesros)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tesros)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/tesros/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597265273492)
 
 </div>
-
-<br>
-
-<img src="assets/stats.png" alt="Tesros at a glance: 4 experts, 12+ years, 5 services, 2 live products" width="100%">
 
 <br>
 
@@ -58,19 +51,15 @@ We don't only build for others. These two are ours. Our own team designs, builds
 
 <br>
 
+<img src="assets/stats.png" alt="Tesros at a glance: 4 experts, 12+ years, 5 services, 2 live products" width="100%">
+
+<br>
+
 <img src="assets/svc.png" alt="Five services: product design, web and mobile, launch and growth, team extension, AI and automation" width="100%">
 
 <br>
 
 <img src="assets/flow.png" alt="Process: understand, design, build, grow" width="100%">
-
-<br>
-
-<img src="assets/exp.png" alt="Years of experience of each Tesros lead" width="100%">
-
-<br>
-
-<img src="assets/biz.png" alt="Three businesses: Tesros Products, Tesros Tech, Tesros Goods" width="100%">
 
 <br>
 
@@ -92,16 +81,7 @@ We don't only build for others. These two are ours. Our own team designs, builds
 
 <br>
 
-## The team
-
-<table>
-  <tr>
-    <td align="center" width="25%"><b>Asad Hossain</b><br><sub>Head of Product<br>and Innovation</sub></td>
-    <td align="center" width="25%"><b>Jahangir Alam</b><br><sub>Digital Product and<br>Innovation Lead</sub></td>
-    <td align="center" width="25%"><b>Kamrul Hassan Abir</b><br><sub>AI and<br>Technical Lead</sub></td>
-    <td align="center" width="25%"><b>Adib Akhtab</b><br><sub>Quality and<br>Systems Lead</sub></td>
-  </tr>
-</table>
+<img src="assets/team.png" alt="The Tesros team: Asad Hossain, Jahangir Alam, Kamrul Hassan Abir, Adib Akhtab" width="100%">
 
 <br>
 
